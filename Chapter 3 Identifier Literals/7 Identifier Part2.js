@@ -1,0 +1,9 @@
+var name ="ishita";
+var firstName = "ishita"; //Camel case
+var first_name = "ishita"; //Snake case
+var FirstName = "ishita"; //Pascal case
+var FIRST_NAME = "ishita"; //Constant case
+var First_Name = "ishita"; //Title case
+var firstNameValue = "ishita"; //Camel case with suffix
+var first_name_value = "ishita"; //Snake case with suffix
+var FirstNameValue = "ishita"; //Pascal case with suffix
